@@ -1,0 +1,91 @@
+.site-footer {
+  background-color: #222;
+  color: #fff;
+  padding: 40px 20px 20px 20px;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about, .footer-links, .footer-contact, .footer-social {
+  flex: 1 1 200px;
+}
+
+.footer-about h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #ffdd00;
+}
+
+.footer-links h4,
+.footer-contact h4,
+.footer-social h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #ffdd00;
+}
+
+.footer-links a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 5px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffdd00;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+}
+
+.footer-social .social-icons a {
+  color: #fff;
+  margin-right: 10px;
+  font-size: 20px;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.footer-social .social-icons a:hover {
+  color: #ffdd00;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.footer-social .social-icons a {
+  color: #fff;
+  margin-right: 10px;
+  font-size: 24px;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.footer-social .social-icons a:hover {
+  color: #ffdd00;
+  transform: scale(1.2);
+}

@@ -1,0 +1,285 @@
+/* Cart.css */
+
+.cart-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.cart-container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #222;
+}
+
+.empty-cart {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #777;
+  padding: 2rem 0;
+}
+
+/* Table Layout */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.cart-header,
+.cart-row {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.cart-header {
+  font-weight: 600;
+  background: #f9f9f9;
+}
+
+.cart-header span,
+.cart-row > * {
+  display: table-cell;
+  padding: 0.75rem;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.cart-product {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.75rem;
+}
+
+.cart-product img {
+  width: 55px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Quantity Column */
+.cart-row input[type="number"] {
+  width: 70px;
+  padding: 6px 8px;
+  text-align: center;
+  font-size: 0.95rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin: auto;
+  display: block;
+}
+
+/* Action Column */
+.cart-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.cart-actions button {
+  min-width: 85px;
+  padding: 4px 10px;   /* reduced height */
+  font-size: 0.85rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  line-height: 1.2;
+}
+
+/* Remove button */
+.remove-btn {
+  background: #dc3545;
+  color: #fff;
+}
+.remove-btn:hover {
+  background: #bb2d3b;
+  transform: translateY(-1px);
+}
+
+/* Save for later button */
+.save-btn {
+  background: #0d6efd;
+  color: #fff;
+}
+.save-btn:hover {
+  background: #0b5ed7;
+  transform: translateY(-1px);
+}
+
+/* Summary */
+.cart-summary {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  margin-top: 1rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.cart-summary span {
+  display: table-cell;
+  padding: 0.75rem;
+  text-align: right;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-summary span:nth-child(odd) {
+  text-align: left;
+  font-weight: 600;
+}
+
+/* Discount */
+.discount-section {
+  margin: 1.5rem 0;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.discount-section input {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.discount-section button {
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.discount-section button:hover {
+  background: #0b5ed7;
+}
+
+/* Saved Items */
+.saved-items {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #fafafa;
+  border: 1px solid #eee;
+}
+
+.saved-items h3 {
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.saved-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+}
+
+.saved-item button {
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.saved-item button:hover {
+  background: #0b5ed7;
+}
+
+/* Payment Section */
+.payment-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 10px;
+  background: #fdfdfd;
+  border: 1px solid #eee;
+}
+
+.payment-section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.payment-options {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.payment-options label {
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.cod-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.cod-form input {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.payhere-btn {
+  width: 100%;
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.9rem;
+  font-size: 1.05rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.payhere-btn:hover {
+  background: #0b5ed7;
+}
+
+/* Summary rows in separate lines */
+.cart-summary {
+  margin-top: 1rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 1rem;
+  border: 1px solid #eee;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #eee;
+}
+
+.summary-row:last-child {
+  border-bottom: none;
+}
+
+.total-row {
+  font-weight: 600;
+  font-size: 1.1rem;
+}

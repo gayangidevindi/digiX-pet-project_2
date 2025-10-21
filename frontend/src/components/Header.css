@@ -1,0 +1,129 @@
+/* ===============================
+   Header wrapper with dark glass
+   =============================== */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+  background: rgba(10, 25, 47, 0.7); /* Dark navy with transparency */
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* ===============================
+   Inner container (max width)
+   =============================== */
+.header-container {
+  max-width: 1600px; /* increased from 1280px */
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===============================
+   Logo
+   =============================== */
+.logo {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #60a5fa; /* lighter blue for dark bg */
+}
+.logo-link {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease-in-out;
+}
+.logo-link:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   Navigation
+   =============================== */
+.nav {
+  display: none;
+}
+@media (min-width: 768px) {
+  .nav {
+    display: flex;
+    gap: 2.5rem;
+    font-weight: 500;
+  }
+}
+.nav-link {
+  color: #e5e7eb; /* light gray for contrast */
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+.nav-link:hover {
+  color: #60a5fa; /* light blue */
+  transform: scale(1.05);
+}
+
+/* ===============================
+   Actions section
+   =============================== */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.signin {
+  color: #e5e7eb; /* light gray */
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.signin:hover {
+  color: #60a5fa;
+}
+.signup {
+  padding: 0.5rem 1.25rem;
+  background: #2563eb; /* blue-600 */
+  color: white;
+  border-radius: 0.75rem;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.4);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.signup:hover {
+  background: #1d4ed8; /* darker blue */
+  transform: scale(1.05);
+}
+
+/* ===============================
+   Cart
+   =============================== */
+.cart {
+  position: relative;
+  display: inline-block;
+}
+.cart-icon {
+  width: 26px;
+  height: 26px;
+  color: #e5e7eb; /* light gray */
+  transition: color 0.2s ease;
+}
+.cart:hover .cart-icon {
+  color: #60a5fa;
+}
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ef4444; /* red-500 */
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
