@@ -1,70 +1,110 @@
-# Getting Started with Create React App
+# digiX - Frontend (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is the frontend application for the digiX pet project. It was bootstrapped with Create React App and provides the user interface for the project.
 
-## Available Scripts
+## Project overview
 
-In the project directory, you can run:
+The frontend is a single-page React application (ES6+) that renders the UI and communicates with a backend API when available. The UI is built using plain CSS and standard HTML5 markup.
 
-### `npm start`
+## Technologies
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- JavaScript (ES6+)
+- React (Create React App)
+- HTML5
+- CSS3
+- Node.js & npm (for development and build)
+- Optional: yarn
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The repository language breakdown is primarily JavaScript and CSS with a small amount of HTML.
 
-### `npm test`
+## Prerequisites
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js (recommended >= 14)
+- npm (recommended >= 6) or yarn
 
-### `npm run build`
+## Getting started (development)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone the repository:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+   git clone https://github.com/gayangidevindi/digiX-pet-project_2.git
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Change to the frontend directory:
 
-### `npm run eject`
+   cd digiX-pet-project_2/frontend
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3. Install dependencies:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+   npm install
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+   or
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+   yarn install
 
-## Learn More
+4. Start the development server:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+   npm start
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+   Then open http://localhost:3000 in your browser. The app will reload when you make changes.
 
-### Code Splitting
+## Available scripts
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- `npm start` — Runs the app in development mode.
+- `npm test` — Launches the test runner (Create React App default setup).
+- `npm run build` — Builds the app for production into the `build/` folder.
+- `npm run eject` — Ejects Create React App configuration (one-way operation).
 
-### Analyzing the Bundle Size
+Refer to the Create React App docs for more details: https://facebook.github.io/create-react-app/docs/getting-started
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Environment variables
 
-### Making a Progressive Web App
+If the frontend communicates with a backend API, create a `.env` file in the `frontend/` folder and add variables prefixed with `REACT_APP_`. Example:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+REACT_APP_API_URL=https://api.example.com
 
-### Advanced Configuration
+After creating or changing `.env`, restart the dev server.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Project structure (typical)
 
-### Deployment
+- `public/` — static assets and `index.html`
+- `src/` — application source code
+  - `index.js` — app entry
+  - `App.js` — top-level component
+  - `components/` — reusable components
+  - `pages/` — page-level components
+  - `styles/` — CSS files
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Adjust the structure above if your repository differs.
 
-### `npm run build` fails to minify
+## Testing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project uses Create React App's default testing tools (Jest + React Testing Library). Run `npm test` to launch the test runner.
+
+## Building for production
+
+Run `npm run build` to create an optimized production build in the `build/` folder. The build output is minified and filenames include content hashes for caching.
+
+## Deployment
+
+You can deploy the `build/` folder to any static host (Netlify, Vercel, GitHub Pages, AWS S3, etc.). See the CRA deployment guide for tips.
+
+## Troubleshooting
+
+- If `npm start` or `npm run build` fails, try removing `node_modules` and lockfiles (`package-lock.json` or `yarn.lock`) and reinstalling dependencies.
+- Ensure your Node.js and npm versions match the project's requirements.
+
+## Contributing
+
+Contributions are welcome. Suggested workflow:
+
+1. Fork the repository
+2. Create a feature branch
+3. Make changes and add tests where appropriate
+4. Open a pull request describing your changes
+
+## License & contact
+
+Add your project license here (for example, MIT) and link to your GitHub profile or contact information.
+
+---
+
+This README was updated to include technologies, setup instructions, and development notes for the frontend. Update any backend-specific settings and env examples to match your actual configuration.
